@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fileway — file manager for Android</title>
+  <meta name="description" content="Fileway is a simple and fast file manager for Android: phone and SD card, network folders, Google Drive, built-in viewers.">
+  <link rel="icon" href="icon.png">
+  <style>
+    :root { --bg: #f6f8fc; --surface: #fff; --text: #1b1f27; --muted: #5b6474; --primary: #1e6feb; --border: #e3e8f0; color-scheme: light dark; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #11141a; --surface: #1a1f27; --text: #e6e9ef; --muted: #9aa3b2; --primary: #7fb0ff; --border: #2a313c; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 Roboto, "Segoe UI", system-ui, -apple-system, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px 24px 20px; }
+    header { display: flex; gap: 16px; align-items: center; margin-bottom: 12px; }
+    header img { width: 72px; height: 72px; border-radius: 16px; }
+    h1 { font-size: 28px; line-height: 1.25; margin: 0; }
+    h2 { font-size: 19px; margin: 24px 0 6px; }
+    .meta { color: var(--muted); font-size: 15px; margin: 2px 0 0; }
+    ul { padding-left: 20px; margin: 6px 0; }
+    li { margin: 3px 0; }
+    .links { border-top: 1px solid var(--border); margin-top: 24px; padding-top: 14px; }
+    a { color: var(--primary); }
+    footer { color: var(--muted); font-size: 14px; text-align: center; margin-top: 16px; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <header>
+      <img src="icon.png" alt="Fileway icon">
+      <div>
+        <h1>Fileway</h1>
+        <p class="meta">File manager for Android · Файловый менеджер для Android</p>
+      </div>
+    </header>
+
+    <p>Fileway is a simple and fast file manager for Android. Browse your phone, SD card, network folders and Google
+      Drive, keep files tidy and open photos, videos, music, PDFs and text right in the app.</p>
+
+    <h2>Features</h2>
+    <ul>
+      <li>Phone and SD card: categories, list, tiles or table, sorting, search, hidden files, light and dark themes.</li>
+      <li>Copy, move, rename, share and delete files; deleted files go to the trash. ZIP archives open like folders.</li>
+      <li>Built-in viewers: photos, video, music in the background, PDF with search and bookmarks, text editor.</li>
+      <li>Network folders: SMB (Windows, NAS, Samba), FTP and FTPS, SFTP, WebDAV (Nextcloud, ownCloud, Yandex Disk).</li>
+      <li>FTP server: open the phone’s files on a computer over Wi-Fi.</li>
+      <li>Tools: properties with checksums, APK details, storage analysis, duplicate files, installed apps.</li>
+    </ul>
+
+    <h2>Google Drive</h2>
+    <p>Add your Google Drive and work with it like with any other folder: browse your files and folders, open and copy
+      files to the phone, upload files from the phone, create folders, rename, move and delete. Google Docs, Sheets
+      and Slides are opened as DOCX, XLSX and PPTX files, and deleted items go to the Google Drive trash.</p>
+    <p>You sign in with Google: the account chooser and the consent screen are Google’s own, and Fileway never sees
+      your password. Fileway connects directly from your phone to Google Drive and uses the access only for the actions
+      you choose; it does not send your files or account data to us or to anyone else. Deleting the Google Drive
+      connection in Fileway revokes its access. See the <a href="privacy/">privacy policy</a> for
+      details.</p>
+
+    <h2>Privacy</h2>
+    <p>There is no account and no Fileway server. Your files stay on your phone and go only to the servers and cloud
+      storage you add, to computers you let connect to the FTP server and to apps you share them with.
+      Fileway shows ads through Google AdMob; a one-time Premium purchase removes them.</p>
+
+    <div class="links">
+      <a href="https://play.google.com/store/apps/details?id=com.dmn.fileway">Get it on Google Play</a> ·
+      Privacy policy: <a href="privacy/">English</a>, <a href="privacy/ru/">Русский</a> ·
+      Contact: <a href="mailto:abdukulov.work@gmail.com">abdukulov.work@gmail.com</a>
+    </div>
+  </div>
+  <footer>Abdukulov Talgat</footer>
+</main>
+</body>
+</html>
